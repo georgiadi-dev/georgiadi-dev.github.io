@@ -1055,7 +1055,7 @@
             <div class="case-body">
               <h3 data-i18n="c3Title">Лендинг + Telegram-бот (единая база)</h3>
               <ul class="case-list">
-                <li data-i18n="c3b1">Этот сайт-портфолио уже работает на бесплатном хостинге с формой в Telegram</li>
+                <li data-i18n="c3b1">Светлый демо-лендинг SmileLab Dental, связанный с тем же Telegram-ботом</li>
                 <li data-i18n="c3b2">Заявки с сайта и из бота падают в одну общую Google Таблицу и чат админа</li>
                 <li data-i18n="c3b3">Быстрая загрузка на телефонах, переключатель RU / UZ, чистый адаптивный дизайн</li>
                 <li data-i18n="c3b4">Отлично подходит для клиник, салонов, курсов и локальных сервисов</li>
@@ -1066,7 +1066,7 @@
                 <span class="chip">Telegram</span>
                 <span class="chip">$0 Hosting</span>
               </div>
-              <button type="button" class="btn btn-secondary btn-block" data-pick-tariff="pro" data-i18n="c3Btn">Заказать такую связку →</button>
+              <a href="https://georgiadi-dev.github.io/smilelab-demo/" target="_blank" rel="noopener" class="btn btn-primary btn-block" data-i18n="c3Btn">Открыть демо-сайт →</a>
             </div>
           </article>
         </div>
@@ -1219,7 +1219,7 @@
                 <span data-i18n="ctDirect">Написать напрямую</span>
                 <span class="mono">@Konstantin_Georgiadi ↗</span>
               </a>
-              <a id="channelLink" href="https://t.me/Konstantin_Georgiadi" target="_blank" rel="noopener" class="contact-pill">
+              <a id="channelLink" href="https://t.me/georgiadi_dev" target="_blank" rel="noopener" class="contact-pill">
                 <span data-i18n="ctChannel">Канал портфолио</span>
                 <span class="mono">KG Dev • Проекты ↗</span>
               </a>
@@ -1285,9 +1285,9 @@
     //  НАСТРОЙКИ (вставьте сюда свой URL скрипта формы и ссылку на канал)
     // =========================================================================
     const SITE_CONFIG = {
-      SCRIPT_URL: '', // Вставьте URL Web App (.../exec) из Google Apps Script ниже
+      SCRIPT_URL: '', // Вставьте URL Web App (.../exec) из Google Apps Script, если нужна таблица
       TELEGRAM_USERNAME: 'Konstantin_Georgiadi',
-      CHANNEL_URL: 'https://t.me/georgiadi_dev', // Замените на ссылку канала «KG Dev • Проекты»
+      CHANNEL_URL: 'https://t.me/georgiadi_dev',
     };
 
     if (SITE_CONFIG.CHANNEL_URL) {
@@ -1327,11 +1327,11 @@
         c2b4: 'Работает 24/7 без ежемесячной оплаты за сервер и хостинг',
         c3Tag: '#сайт #связка', c3Handle: 'Сайт + Бот',
         c3Title: 'Лендинг + Telegram-бот (единая база)',
-        c3b1: 'Этот сайт-портфолио уже работает на бесплатном хостинге с формой в Telegram',
+        c3b1: 'Светлый демо-лендинг SmileLab Dental, связанный с тем же Telegram-ботом',
         c3b2: 'Заявки с сайта и из бота падают в одну общую Google Таблицу и чат админа',
         c3b3: 'Быстрая загрузка на телефонах, переключатель RU / UZ, чистый адаптивный дизайн',
         c3b4: 'Отлично подходит для клиник, салонов, курсов и локальных сервисов',
-        c3Btn: 'Заказать такую связку →',
+        c3Btn: 'Открыть демо-сайт →',
         tariffsEyebrow: 'Услуги и тарифы',
         tariffsTitle: 'Оплата 1 раз за разработку — без абонентки за сервер',
         tariffsSub: 'Подходит для любого бизнеса: учебный центр, каталог магазина, клиника, салон, доставка, автосервис или услуги.',
@@ -1421,11 +1421,11 @@
         c2b4: 'Server va xosting uchun oylik to‘lovsiz 24/7 ishlaydi',
         c3Tag: '#sayt #integratsiya', c3Handle: 'Sayt + Bot',
         c3Title: 'Lending + Telegram-bot (yagona baza)',
-        c3b1: 'Bu portfolio-sayt bepul xostingda va Telegramga ariza yuboradigan shakl bilan ishlaydi',
+        c3b1: 'O‘sha Telegram-botga ulangan SmileLab Dental demo-lendingi',
         c3b2: 'Sayt va botdagi arizalar bitta Google Jadval va admin chatiga tushadi',
         c3b3: 'Telefonda tez ochiladi, RU / UZ almashish, toza moslashuvchan dizayn',
         c3b4: 'Klinikalar, salonlar, kurslar va lokal xizmatlar uchun juda qulay',
-        c3Btn: 'Shunday yechim buyurtma qilish →',
+        c3Btn: 'Demo-saytni ochish →',
         tariffsEyebrow: 'Xizmatlar va tariflar',
         tariffsTitle: '1 marta to‘lov — server uchun oylik abonent to‘lovisiz',
         tariffsSub: 'Istalgan biznes uchun: o‘quv markazi, do‘kon katalogi, klinika, salon, yetkazib berish, avtoservis yoki xizmatlar.',
